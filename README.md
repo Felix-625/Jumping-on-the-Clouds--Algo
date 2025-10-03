@@ -1,1 +1,3 @@
 # Jumping-on-the-Clouds--Algo
+
+This problem, where a player must jump across clouds represented by an array, minimizing energy use while avoiding unsafe clouds. The main function reads the number of clouds and their types as input, cleans and splits the input strings using helper functions ltrim, rtrim, and split, then converts them into integers stored in a vector. This vector is passed to the jumpingOnClouds function, which is currently unimplemented but will contain the logic to calculate the minimum energy required to jump across the clouds. Finally, the result is written to an output file.
